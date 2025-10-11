@@ -61,6 +61,7 @@ FaceCertify replaces manual ID checking with real-time facial verification using
 ```plaintext
 FaceCertify/
 ├── app.py                  # Main Flask application
+├── vercel.json                  # Vercel configuration for Python app
 ├── requirements.txt
 ├── .gitignore
 ├── README.md
